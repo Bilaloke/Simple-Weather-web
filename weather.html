@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Forecast</title>
+    <link href="Css/weather.css" rel="stylesheet" />
+    <style>
+      html {
+        background-image: url(Image/rainback.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="whole">
+      <div class="left">
+        <div class="slim">
+          <img src="Image/location.png" alt="Location" />
+          <input type="text" class="city" id="cityInput" placeholder="Search another city (default: Lagos)" />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="showbox">
+          <div class="one">
+            <div class="temperature">28°</div>
+            <div class="weather-desc">Rainy Day</div>
+            <div class="weather-detail">
+              Today, expect a rainy day with temperatures around 28°C. Make sure
+              to grab your umbrella and prepare before heading out.
+            </div>
+          </div>
+          <div class="two">
+            <div class="twotop">
+              <div class="twolft">
+                <div class="box-label">🌡️ FEELS LIKE</div>
+                <div class="boxValue">30°</div>
+                <div class="subtext">Humidity is making it feel warmer</div>
+              </div>
+              <div class="tworgt">
+                <div class="box-label">💧 PRECIPITATION</div>
+                <div class="boxValue">2.3"</div>
+                <div class="subtext">in last 24h</div>
+              </div>
+            </div>
+            <div class="twobtm">
+              <div class="twolft">
+                <div class="box-label">👁️ VISIBILITY</div>
+                <div class="boxValue">6 mi</div>
+              </div>
+              <div class="tworgt">
+                <div class="box-label">💦 HUMIDITY</div>
+                <div class="boxValue">82%</div>
+                <div class="subtext">The dew point is 25° right now</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="top">
+          <div class="forecast-header">⏰ HOURLY FORECAST</div>
+          <hr />
+          <div class="hourly-scroll">
+            <div class="hourly-item">
+              <div class="hour">Now</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">28°</div>
+            </div>
+            <div class="hourly-item">
+              <div class="hour">15:00</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">28°</div>
+            </div>
+            <div class="hourly-item">
+              <div class="hour">16:00</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">26°</div>
+            </div>
+            <div class="hourly-item">
+              <div class="hour">17:00</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">29°</div>
+            </div>
+            <div class="hourly-item">
+              <div class="hour">18:00</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">32°</div>
+            </div>
+            <div class="hourly-item">
+              <div class="hour">19:00</div>
+              <div>🌧️</div>
+              <div class="hourlyTemp">28°</div>
+            </div>
+          </div>
+        </div>
+        <div class="middle">
+          <div class="forecast-header">📅 10-DAY FORECAST</div>
+          <hr />
+          <div class="daily-list">
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Today</div>
+                <div class="day-date">17/09</div>
+              </div>
+              <div>☁️</div>
+              <div class="daily-temp">28°</div>
+            </div>
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Thu</div>
+                <div class="day-date">18/09</div>
+              </div>
+              <div>☁️</div>
+              <div class="daily-temp">28°</div>
+            </div>
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Fri</div>
+                <div class="day-date">19/09</div>
+              </div>
+              <div>☁️</div>
+              <div class="daily-temp">26°</div>
+            </div>
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Sat</div>
+                <div class="day-date">20/09</div>
+              </div>
+              <div>☁️</div>
+              <div class="daily-temp">29°</div>
+            </div>
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Sun</div>
+                <div class="day-date">21/09</div>
+              </div>
+              <div>🌧️</div>
+              <div class="daily-temp">32°</div>
+            </div>
+            <div class="daily-item">
+              <div>
+                <div class="day-name">Mon</div>
+                <div class="day-date">22/09</div>
+              </div>
+              <div>☁️</div>
+              <div class="daily-temp">28°</div>
+            </div>
+          </div>
+        </div>
+        <div class="bottom">
+          <div class="lft">
+            <div class="box-label">☀️ UV INDEX</div>
+            <div class="boxValue">3</div>
+            <div class="subtext">Moderate</div>
+            <div style="margin-top: 10px">
+              <div
+                style="
+                  height: 4px;
+                  background: linear-gradient(
+                    to right,
+                    #22c55e,
+                    #eab308,
+                    #ef4444
+                  );
+                  border-radius: 2px;
+                "
+              ></div>
+              <div class="box-subtext" style="margin-top: 5px; font-size: 11px">
+                Use sun protection until 16:00
+              </div>
+            </div>
+          </div>
+          <div class="rgt">
+            <div class="box-label">💨 WIND</div>
+            <div class="boxValue">
+              3 <span style="font-size: 16px">MPH</span>
+            </div>
+            <div class="subtext">Wind</div>
+            <div style="margin-top: 10px">
+              <div class="boxValue" style="font-size: 24px">
+                9 <span style="font-size: 14px">MPH</span>
+              </div>
+              <div class="subtext">Gusts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="Javascript/weather.js"></script>
+  </body>
+</html>

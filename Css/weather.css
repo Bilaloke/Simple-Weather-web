@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    background-color: #0a0a0a;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    font-family:  'Segoe UI',  sans-serif;
+    overscroll-behavior: none;
+}
+
+.whole {
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    display: flex;
+    width: 90%;
+    max-width: 1400px;
+    min-height: 700px;
+    padding: 40px;
+    gap: 30px;
+}
+
+.left {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.slim {
+    background-color: rgba(30, 30, 30, 0.8);
+    height: 50px;
+    border-radius: 25px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slim img {
+    height: 20px;
+    width: 20px;
+    opacity: 0.9;
+}
+
+.slim #cityInput {
+    flex: 1;
+    height: 34px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 17px;
+    padding: 0 15px;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.slim #cityInput::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.slim #cityInput:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.slim #searchBtn {
+    height: 34px;
+    padding: 0 18px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 17px;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.slim #searchBtn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.slim #searchBtn:active {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.city {
+    margin: 0;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.showbox {
+    flex: 1;
+    width: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+    background:  rgba(29, 54, 87, 0.4);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    position: relative;
+}
+
+.one {
+    height: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.temperature {
+    font-size: 120px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.weather-desc {
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.weather-detail {
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+    opacity: 0.7;
+    max-width: 80%;
+}
+
+.two {
+    height: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.twotop,.twobtm {
+    height: 50%;
+    display: flex;
+    gap: 15px;
+}
+
+.twolft,.tworgt {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.box-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    opacity: 0.6;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    letter-spacing: 0.5px;
+}
+
+.boxValue {
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.subtext {
+    font-size: 13px;
+    opacity: 0.7;
+    margin-top: 5px;
+}
+
+.right {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.top,.middle {
+    background-color: rgba(30, 30, 30, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.top {
+    min-height: 180px;
+}
+
+.middle {
+    min-height: 280px;
+}
+
+.forecast-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.forecast-header img {
+    width: 14px;
+    height: 14px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 15px;
+}
+
+.hourly-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.hourly-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 60px;
+}
+
+.hour {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.hourlyTemp {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.daily-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.daily-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.day-name {
+    font-size: 14px;
+    width: 60px;
+}
+
+.day-date {
+    font-size: 11px;
+    opacity: 0.5;
+}
+
+.daily-temp {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.bottom {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+}
+
+.lft,
+.rgt {
+    flex: 1;
+    background-color: rgba(30, 30, 30, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.daily-list::-webkit-scrollbar{
+    height: 6px;
+}
+
+.daily-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.daily-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+.hourly-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.hourly-scroll::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.hourly-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+/*i USED THE AID OF AI TO GENRATE THIS VARIATIONS*/
+@media (max-width: 1200px) {
+    .whole {
+        flex-direction: column;
+        padding: 30px;
+    }
+    
+    .left,
+    .right {
+        width: 100%;
+    }
+    
+    .showbox {
+        min-height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .whole {
+        padding: 20px;
+    }
+    
+    .temperature {
+        font-size: 80px;
+    }
+    
+    .weather-desc {
+        font-size: 22px;
+    }
+    
+    .twotop,
+    .twobtm {
+        flex-direction: column;
+    }
+    
+    .bottom {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .whole {
+        padding: 15px;
+    }
+    
+    .showbox {
+        padding: 20px;
+    }
+    
+    .temperature {
+        font-size: 60px;
+    }
+    
+    .box-value {
+        font-size: 24px;
+    }
+}
